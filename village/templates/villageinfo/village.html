@@ -1,0 +1,229 @@
+{% extends 'home/base.html' %}
+{% load static %}
+{% block title %}
+Village Info | Vadkhal Grampanchayat
+{% endblock title %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'villageinfo/css/village.css' %}">
+{% endblock css %}
+{% block content %}
+ <!-- Column 2 -->
+ <div class="col-2">
+    <div class="head">
+      <h1>गावाचा आराखडा</h1>
+      <hr />
+      <i class="fa-solid fa-caret-down"></i>
+      <p style="font-size: 13px; margin-top: 0.6rem; color: aliceblue">
+        <b><a href="/" style="text-decoration: none; color: white;">Home</a></b> / गावाचा आराखडा 
+      </p>
+    </div>
+
+    <div class="village-info">
+      <div class="content">
+        <p>
+          २०११ च्या जनगणनेनुसार कर्नाळा गावाचा स्थान कोड किंवा गाव कोड
+          ५५३४९८ आहे. कर्नाळा हे गाव महाराष्ट्र राज्यातील रायगड जिल्ह्यातील
+          पनवेल तालुक्यात आहे. हे उपजिल्हा मुख्यालय पनवेल (तहसीलदार
+          कार्यालय) पासून 18 किमी अंतरावर आणि जिल्हा मुख्यालय अलिबागपासून 56
+          किमी अंतरावर आहे. 2009 च्या आकडेवारीनुसार, कर्नाळा गाव देखील
+          ग्रामपंचायत आहे.
+        </p>
+        <p>
+          गावाचे एकूण क्षेत्रफळ ६५९ हेक्टर अाहे. कर्नाळा गावाची एकूण
+          लोकसंख्या १,५०६ आहे, त्यापैकी पुरुषांची लोकसंख्या ७७४ आहे तर
+          महिलांची लोकसंख्या ७३२ आहे. कर्नाळा गावाचा साक्षरता दर ७६.४९% आहे,
+          त्यापैकी ८२.३०% पुरुष आणि ७०.३६% महिला साक्षर आहेत. कर्नाळा गावात
+          सुमारे ३२६ घरे आहेत.
+        </p>
+        <p>
+          प्रशासनाचा विचार केला तर कर्नाळा गावाचा कारभार एका सरपंचाद्वारे
+          केला जातो जो स्थानिक निवडणुकांद्वारे गावाचा प्रतिनिधी निवडला जातो.
+          2019 च्या आकडेवारीनुसार, कर्नाळा गाव उरण विधानसभा मतदारसंघ आणि
+          मावळ लोकसभा मतदारसंघांतर्गत येते. सर्व प्रमुख आर्थिक
+          क्रियाकलापांसाठी पनवेल हे कर्नाळ्यापासून सर्वात जवळचे शहर आहे, जे
+          अंदाजे 18 किमी अंतरावर आहे.
+        </p>
+      </div>
+
+      <div class="popullation">
+        <head>
+          <h1>लोकसंख्या</h1>
+          <hr />
+        </head>
+        <div class="pop">
+          <div class="total-pop">
+            <h1>१५०६</h1>
+            <p>एकूण लोकसंख्या</p>
+          </div>
+          <div class="male">
+            <h1>७७४</h1>
+            <p>पुरुष</p>
+          </div>
+          <div class="female">
+            <h1>७३२</h1>
+            <p>महिला</p>
+          </div>
+        </div>
+        <div class="literrate">
+          <div class="total-lit">
+            <h1>११५२</h1>
+            <p>एकूण शिक्षित</p>
+          </div>
+          <div class="male">
+            <h1>६३७</h1>
+            <p>पुरुष</p>
+          </div>
+          <div class="female">
+            <h1>५१५</h1>
+            <p>महिला</p>
+          </div>
+        </div>
+        <div class="iiliterrate">
+          <div class="total-iilit">
+            <h1>३५४</h1>
+            <p>एकूण अशिक्षित</p>
+          </div>
+          <div class="male">
+            <h1>१३७</h1>
+            <p>पुरुष</p>
+          </div>
+          <div class="female">
+            <h1>२१७</h1>
+            <p>महिला</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="village-overwiew">
+        <head>
+          <h1>कर्नाळा गावाचा आढावा</h1>
+          <hr />
+        </head>
+
+        <div class="overwiew">
+          <div class="block">
+            <h1>कर्नाळा</h1>
+            <p>ग्रामपंचायत</p>
+          </div>
+          <div class="block">
+            <h1>पनवेल</h1>
+            <p>तहसील</p>
+          </div>
+          <div class="block">
+            <h1>रायगड</h1>
+            <p>जिल्हा</p>
+          </div>
+          <div class="block">
+            <h1>महाराष्ट्र</h1>
+            <p>राज्य</p>
+          </div>
+          <div class="block">
+            <h1>N/A</h1>
+            <p>पिनकोड</p>
+          </div>
+          <div class="block">
+            <h1>३२६</h1>
+            <p>घरे</p>
+          </div>
+          <div class="block">
+            <h1>उरण</h1>
+            <p>विधानसभा मतदारसंघ</p>
+          </div>
+          <div class="block">
+            <h1>मावळ</h1>
+            <p>संसद मतदारसंघ</p>
+          </div>
+          <div class="block">
+            <h1>पनवेल(१८ km)</h1>
+            <p>जवळचे शहर</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="karnala-villages">
+        <head>
+          <h1>कर्नाळा ग्रामपंचायतीतील गावे</h1>
+          <hr />
+        </head>
+
+        <div class="villages">
+          <div class="v">
+            <h1>बारापाडा</h1>
+          </div>
+          <div class="v">
+            <h1>डोलघर</h1>
+          </div>
+          <div class="v">
+            <h1>कल्हे</h1>
+          </div>
+          <div class="v">
+            <h1>कर्नाळा</h1>
+          </div>
+        </div>
+      </div>
+
+      <div class="schools">
+        <head>
+          <h1>कर्नाळा ग्रामपंचायतीतील शाळा</h1>
+          <hr>
+        </head>
+
+        <div class="sch">
+          <h1>शाळा</h1>
+          <div class="info">
+            <div class="s">
+              <h1>१</h1>
+              <p>तारा</p>
+            </div>
+            <div class="s">
+              <h1>२</h1>
+              <p>बारापाडा</p>
+            </div>
+            <div class="s">
+              <h1>१</h1>
+              <p>डोलघर</p>
+            </div>
+            <div class="s">
+              <h1>१</h1>
+              <p>कल्ले</p>
+            </div>
+          </div>                                                                                                    
+        </div>
+
+        <div class="hsch">
+          <h1>महाविद्यालय</h1>
+          <div class="info">
+            <div class="h">
+              <h1>१</h1>
+              <p>तारा</p>
+            </div>
+            <div class="h">
+              <h1>१</h1>
+              <p>बारापाडा</p>
+            </div>
+            </div>
+        </div>
+        
+        <div class="angan">
+          <h1>अंगणवाडी</h1>
+          <div class="info">
+            <div class="a">
+              <h1>१</h1>
+              <p>तारा</p>
+            </div>
+            <div class="a">
+              <h1>१</h1>
+              <p>डोलघर</p>
+            </div>
+            <div class="a">
+              <h1>१</h1>
+              <p>कल्ले</p>
+            </div>
+            </div>
+        </div>                                                                                                
+        </div> 
+      </div>
+    </div>
+  </div>
+
+{% endblock content %}

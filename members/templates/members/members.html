@@ -1,0 +1,25 @@
+{% extends "home/base.html" %} {% load static %} {% block title %} Members
+|Vadkhal Grampanchayat {% endblock title %} {% block css %}
+<link rel="stylesheet" href="{% static '/css/m.css' %}" />
+{% endblock css %} {% block content %}
+<div class="col-2">
+  <div class="head">
+    <h1>सदस्य</h1>
+    <hr />
+    <i class="fa-solid fa-caret-down"></i>
+    <p style="font-size: 13px; margin-top: 0.6rem; color: aliceblue">
+      <b><a href="/" style="text-decoration: none; color: white">Home</a></b> /
+      सदस्य
+    </p>
+  </div>
+  <div class="members-cart">
+    <div class="members">
+      <img src="{% static 'image/m1.png' %}" alt="" />
+      <div class="info">
+        <p>Name</p>
+        <p>+1234567890</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock content %}

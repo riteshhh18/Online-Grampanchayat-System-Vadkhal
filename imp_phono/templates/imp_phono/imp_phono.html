@@ -1,0 +1,72 @@
+{% extends 'home/base.html' %} {% load static %} {% block title %} IMP Phone
+Numbers | Vadkhal Grampanchayat {% endblock title %} {% block css %}
+<link rel="stylesheet" href="{% static 'imp_phono/css/ip.css' %}" />
+{% endblock css %} {% block content %}
+<div class="col-2">
+  <div class="head">
+    <h1>महत्त्वाचे संपर्क</h1>
+    <hr />
+    <i class="fa-solid fa-caret-down"></i>
+    <p style="font-size: 13px; margin-top: 0.6rem; color: aliceblue">
+      <b><a href="/" style="text-decoration: none; color: white">Home</a></b> /
+      महत्त्वाचे संपर्क
+    </p>
+  </div>
+
+  <div class="row-1">
+    <div class="contacts">
+      <div class="c">
+        <p>सरपंच</p>
+        <p>+९१ ९८९०५९३६००</p>
+      </div>
+      <hr />
+      <div class="c">
+        <p>उपसरपंच</p>
+        <p>+९१ ८३०८१९८७५६</p>
+      </div>
+      <hr />
+      <div class="c">
+        <p>नरेश सीताराम भोनकर(अधिकारी)</p>
+        <p>+९१ ९०११९६८३८५</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="row-2">
+    <div class="contacts">
+      <div class="c">
+        <p>सुजित गोपाळ गावंड(कर्मचारी)</p>
+        <p>+९१ ९७६२१५३८३०</p>
+      </div>
+      <hr />
+      <div class="c">
+        <p>वैभव अशोक तेजे(कर्मचारी)</p>
+        <p>+९१ ७३०३३३३४३८</p>
+      </div>
+      <hr />
+      <div class="c">
+        <p>राजेंद्र लक्ष्मण पाटील(कर्मचारी)</p>
+        <p>+९१ ९०४९१८८८८६</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="row-3">
+    <div class="contacts">
+      <div class="c">
+        <p>रमेश महादेव नांदगावकर(घंटागाडी चालक)</p>
+        <p>+९१ ७०५७४००४८७</p>
+      </div>
+      <hr />
+      <div class="c">
+        <p>सुरेश जयवंत पाटील(पोलीस पाटील)</p>
+        <p>+९१ ८०८०५२६५०८</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="img">
+    <img src="{% static 'imp_phono/images/members.png' %}" alt="" />
+  </div>
+</div>
+{% endblock content %}

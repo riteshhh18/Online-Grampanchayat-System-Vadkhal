@@ -1,0 +1,26 @@
+{% extends 'home/base.html' %} {% load static %} {% block title %} Gallery |
+Vadkhal Grampanchayat {% endblock title %} {% block css %}
+<link rel="stylesheet" href="{% static 'gallery/css/gal.css' %}" />
+{% endblock css %} {% block content %}
+<div class="col-2">
+  <div class="head">
+    <h1>छायाचित्रे</h1>
+    <hr />
+    <i class="fa-solid fa-caret-down"></i>
+    <p style="font-size: 13px; margin-top: 0.6rem; color: aliceblue">
+      <b><a href="/" style="text-decoration: none; color: white">Home</a></b> /
+      छायाचित्रे
+    </p>
+  </div>
+
+  <div class="gallary">
+    {% for p in images %} {% if p.img %}
+    <div class="img"><img src="{{p.img.url}}" alt="" /></div>
+    {% else %}
+    <div class="img">
+      <img src="{% static 'gallery/images/Gallery/img1.jpg' %}" alt="" />
+    </div>
+    {% endif %} {% endfor %}
+  </div>
+</div>
+{% endblock content %}

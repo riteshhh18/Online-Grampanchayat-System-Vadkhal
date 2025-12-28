@@ -1,0 +1,48 @@
+{% extends 'home/base.html' %} {% load static %} {% block title %} Contact |
+Vadkhal Grampanchayat {% endblock title %} {% block css %}
+<link rel="stylesheet" href="{% static 'contact/css/contact.css' %}" />
+{% endblock css %} {% block content %}
+<style>
+  header::before {
+    z-index: 1;
+  }
+  .col-2 .head {
+    z-index: 1;
+  }
+</style>
+<div class="col-2">
+  <div class="head">
+    <h1>संपर्क</h1>
+    <hr />
+    <i class="fa-solid fa-caret-down"></i>
+    <p style="font-size: 13px; margin-top: 0.6rem; color: aliceblue">
+      <b><a href="/" style="text-decoration: none; color: white">Home</a></b> /
+      संपर्क
+    </p>
+  </div>
+
+  <div class="contact-form">
+    <div class="header">
+      <h1>संपर्क साधा</h1>
+      <hr />
+    </div>
+
+    <form class="form" method="post">
+      {% csrf_token %}
+      <label for="name">नाव:</label>
+      {{form.name}}
+
+      <label for="phono">मोबाइल नंबर:</label>
+      {{form.phono}}
+
+      <label for="email">इ-मेल:</label>
+      {{form.email}}
+
+      <label for="">कारण:</label>
+      {{form.reason}}
+
+      <input type="submit" value="Submit" class="submit" />
+    </form>
+  </div>
+</div>
+{% endblock content %}

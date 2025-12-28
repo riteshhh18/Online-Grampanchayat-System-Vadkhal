@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  background-color: #f2f2f2;
+}
+header {
+  width: 100%;
+  height: 45rem;
+}
+header::before {
+  content: "";
+  background-image: url(../image/bg.jpg);
+  background-size: 100% 100%;
+  position: absolute;
+  z-index: 1;
+  width: 98%;
+  height: 50rem;
+  margin: 0 1rem;
+}
+.container {
+  display: flex;
+  background-color: white;
+  margin: auto;
+  width: 98%;
+}
+/* Column 1 */
+.col-1 {
+  display: flex;
+  flex-direction: column;
+}
+.col-1 .navigation {
+  width: 100%;
+  height: 29rem;
+  z-index: 1;
+}
+.col-1 .navigation .nav {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  margin-left: 2rem;
+  background: red;
+  line-height: 3.5rem;
+  width: 60%;
+  padding: 1.5rem;
+  font-size: 1.6rem;
+}
+.col-1 .navigation .nav hr {
+  opacity: 0.5;
+}
+.col-1 .navigation .nav li a {
+  text-decoration: none;
+  color: white;
+}
+.col-1 .navigation .nav li a:hover {
+  text-decoration: underline;
+}
+
+.col-1 .award {
+  width: 66%;
+  height: 30rem;
+  margin-left: 2rem;
+  margin-top: 2rem;
+  padding: 1px;
+}
+.col-1 .award .title {
+  display: flex;
+  font-size: 14px;
+  justify-content: center;
+}
+.col-1 .award .img {
+  width: 100%;
+  height: 79%;
+  margin-top: 2rem;
+}
+.col-1 .award .img img {
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.col-1 .award .img img:hover {
+  opacity: 0.8;
+}
+
+.col-1 .village-map {
+  width: 66%;
+  height: 30rem;
+  margin-left: 2rem;
+  margin-top: 2rem;
+  padding: 1px;
+}
+.col-1 .village-map .title {
+  display: flex;
+  font-size: 14px;
+  justify-content: center;
+}
+.col-1 .village-map .img {
+  width: 100%;
+  height: 79%;
+  margin-top: 2rem;
+}
+.col-1 .village-map .img img {
+  width: 100%;
+  height: 100%;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.col-1 .village-map .img img:hover {
+  opacity: 0.8;
+}
+/* Column 1 End */
+
+/* Column 2*/
+.col-2 {
+  width: 66%;
+}
+.col-2 .head {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(0, 0, 0, 0.8);
+  height: 35px;
+  font-size: 16px;
+  color: white;
+  width: 93%;
+  flex-direction: column;
+  padding: 3rem;
+  z-index: 1;
+}
+.col-2 .head i {
+  position: absolute;
+  top: 83px;
+  color: rgb(0, 0, 0, 0.8);
+  left: 50%;
+  font-size: 30px;
+}
+
+.col-2 .members-cart {
+  margin-top: 2rem;
+}
+.col-2 .members-cart .members {
+  display: flex;
+  border: 2px solid black;
+  gap: 2rem;
+  font-size: 2rem;
+}
+.col-2 .members-cart .members img {
+  width: 10rem;
+  height: 10rem;
+}
+.col-2 .members-cart .members .info {
+  line-height: 2.5rem;
+}
+/* Column 2 end */
+/* Contact */
+.contact-info {
+  display: flex;
+  color: white;
+  height: 25rem;
+  background-color: rgb(0, 0, 0, 0.9);
+  margin-top: 2rem;
+}
+
+.contact-info .gp-info {
+  width: 22%;
+  font-size: 13px;
+  padding: 40px 35px;
+}
+.contact-info .gp-info .info {
+  margin-top: 20px;
+  line-height: 20px;
+}
+
+.contact-info .phono {
+  width: 22%;
+  font-size: 13px;
+  padding: 40px 35px;
+}
+.contact-info .phono .title {
+  display: flex;
+}
+.contact-info .phono .title i {
+  margin-right: 1rem;
+  font-size: 2.4rem;
+}
+.contact-info .phono .phone-num {
+  display: grid;
+  grid-template-columns: auto auto;
+  margin-top: 20px;
+  line-height: 30px;
+  font-size: 15px;
+}
+.contact-info .phono .phone-num a {
+  text-decoration: none;
+  color: red;
+}
+.contact-info .phono .phone-num a:hover {
+  text-decoration: underline;
+}
+
+.contact-info .pp {
+  width: 22%;
+  font-size: 13px;
+  padding: 40px 35px;
+}
+.contact-info .pp .title {
+  display: flex;
+}
+.contact-info .pp .title i {
+  margin-right: 1rem;
+  font-size: 2.4rem;
+}
+.contact-info .pp .link {
+  display: flex;
+  flex-direction: column;
+  margin-top: 2rem;
+  line-height: 3rem;
+}
+.contact-info .pp .link a {
+  text-decoration: none;
+  color: red;
+  font-size: 1.5rem;
+}
+.contact-info .pp .link a:hover {
+  text-decoration: underline;
+}
+
+.contact-info .contact {
+  width: 22%;
+  font-size: 13px;
+  padding: 40px 35px;
+}
+.contact-info .contact .title {
+  display: flex;
+}
+.contact-info .contact .title i {
+  margin-right: 1rem;
+  font-size: 2.4rem;
+}
+.contact-info .contact .info {
+  margin-top: 20px;
+  font-size: 1.4rem;
+  line-height: 20px;
+}
+.contact-info .contact .info .link a {
+  text-decoration: none;
+  color: red;
+  padding-left: 0.5rem;
+}
+/* Contact End */
+
+footer {
+  color: black;
+  background-color: white;
+  height: 10rem;
+}
+footer .icons {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  top: -1.5rem;
+}
+footer .icons img {
+  width: 3rem;
+  height: 3rem;
+  margin-right: 2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+footer .icons img:hover {
+  opacity: 0.8;
+}
+footer p {
+  font-size: 1.8rem;
+  margin-left: 1.5rem;
+}

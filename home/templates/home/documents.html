@@ -1,0 +1,73 @@
+{% extends 'home/base.html' %}
+{% load static %}
+{% block title %}
+Documents | Karnala Grampanchayat
+{% endblock title %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'home/css/documents.css' %}">
+{% endblock css %}
+{% block content %}
+
+      <!-- Column 2 -->
+      <div class="col-2">
+        <div class="head">
+          <h1>कागदपत्र </h1>
+          <hr />
+          <i class="fa-solid fa-caret-down"></i>
+          <p style="font-size: 13px; margin-top: 0.6rem; color: aliceblue">
+            <b><a href="/" style="text-decoration: none; color: white;">Home</a></b> / कागदपत्र 
+          </p>
+        </div>
+
+        <div class="docs">
+            <ul class="list">
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 1</a> <span>(154 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 2</a><span>(164 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 3</a><span>(160 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 4</a><span>(144 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 5</a><span>(150 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 6</a><span>(125 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 7</a><span>(147 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 8</a><span>(156 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 9</a><span>(180 kb)</span></li>
+                    <hr>
+                <li><i class="fa-regular fa-file-pdf"></i>
+                    <a href="">Document 10</a><span>(139 kb)</span></li>
+                    <hr>
+            </ul>
+        </div>
+      </div>
+      <!-- Column 2 End -->
+
+      <!-- Column 3 -->
+      <div class="col-3">
+        <div class="town-notice">
+            <div class="head">
+                <i class="fa-solid fa-bullhorn"></i>
+                <h1 style="margin-left: 1rem;">Town Notice</h1>
+            </div>
+            <div class="notice">
+                <p>There is No Notice</p>
+            </div>
+        </div>
+      </div>
+      <!-- Column 3 End -->
+    </div>
+{% endblock content %}

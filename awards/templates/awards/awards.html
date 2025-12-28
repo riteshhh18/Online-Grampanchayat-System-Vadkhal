@@ -1,0 +1,51 @@
+{% extends 'home/base.html' %}
+{% load static %}
+{% block title %}
+Awards | Vadkhal Grampanchayat
+{% endblock title %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'awards/css/aw.css' %}">
+{% endblock css %}
+
+{% block content %}
+<div class="col-2">
+    <div class="head">
+        <h1>गावाला प्राप्त पुरस्कार </h1>
+        <hr>
+        <i class="fa-solid fa-caret-down"></i>
+        <p style="font-size: 13px; margin-top: .6rem; color: aliceblue;"><b><a href="/" style="text-decoration: none; color: white;">Home</a></b> / गावाला प्राप्त पुरस्कार </p>
+      </div>
+      <div class="awards">
+        <div class="img">
+            <img src="{% static 'awards/images/award_banner.png' %}" alt="">
+        </div>
+        <div class="content">
+            <div class="names">
+                <p>निर्मल ग्राम पुरस्कार </p>
+                <hr>
+                <p>उत्कृष्ट सरपंच पुरस्कार</p>
+                <hr>
+                <p>स्वछ सुंदर ग्रामपंचायत पुरस्कार</p>
+                <hr>
+                <p>आरोग्यदायी ग्रामपंचायत पुरस्कार</p>
+                <hr>
+                <p>पंचायत सशक्तीकरण पुरस्कार </p>
+                <hr>
+            </div>
+            <div class="years">
+                <p>1998</p>
+                <hr>
+                <p>2005</p>
+                <hr>
+                <p>2006</p>
+                <hr>
+                <p>2009</p>
+                <hr>
+                <p>2015</p>
+                <hr>
+            </div>
+        </div>
+      </div>
+    </div> 
+</div>
+{% endblock content %}

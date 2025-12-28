@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}{% endblock title %}</title>
+    {% block css %}
+    <link rel="stylesheet" href="{% static 'awards/static/awards.css' %}" />
+    {% endblock css %}
+  </head>
+  <body>
+    <header></header>
+    <div class="container">
+      <div class="col-1">
+        <div class="navigation">
+          <ul class="nav">
+            <li><a href="/">HOME</a></li>
+            <hr />
+            <li><a href="{% url 'village_tab' %}">VILLAGE INFO</a></li>
+            <hr />
+            <li><a href="{% url 'imp_phono_tab' %}">IMP PHONE NO.</a></li>
+            <hr />
+            <li><a href="{% url 'members_tab' %}">MEMBERS</a></li>
+            <hr />
+            <li><a href="{% url 'awards_tab' %}">AWARDS</a></li>
+            <hr />
+            <li><a href="{% url 'gallery_tab' %}">GALLARY</a></li>
+            <hr />
+            <li><a href="{% url 'contact_tab' %}">CONTACT US</a></li>
+            <hr />
+          </ul>
+        </div>
+
+        <div class="award">
+          <div class="title">
+            <h1>Puraskar</h1>
+          </div>
+          <div class="img">
+            <img src="{% static 'home/images/ad.jpg' %}" alt="" />
+          </div>
+        </div>
+
+        <div class="village-map">
+          <div class="title">
+            <h1>Village Map</h1>
+          </div>
+          <div class="img">
+            <img src="{% static 'home/images/map.jpg' %}" alt="" />
+          </div>
+        </div>
+      </div>
+      {% block content %} {% endblock content %}
+    </div>
+
+    <!-- Contact -->
+    <section class="contact-info">
+      <div class="gp-info">
+        <div class="title">
+          <h1>ग्रामपंचायत वडखळ</h1>
+        </div>
+        <div class="info">
+          <p>
+            कर्नाळा ची एकुण लोकसंख्या ५८९४ आहे.गावात एकुण पुरुष १६४९ व स्रिया
+            १६०४ आहेत.
+          </p>
+          <p style="margin-top: 20px">
+            गावाचे क्षेत्रफळ ६५९ चौरस कि.मी.आहे. गावाच्या सभोवताली जवळपास ६५००
+            एकर शेत जमिन असुन त्यातील बहुतांशी जमिन बागायती आहे.
+          </p>
+        </div>
+      </div>
+      <div class="phono">
+        <div class="title">
+          <i class="fa-solid fa-phone"></i>
+          <h1>दूरध्वनी क्रमांक</h1>
+        </div>
+        <div class="phone-num">
+          <div class="name"><span>सरपंच</span></div>
+          <div class="num"><span>+९१ ९८९०५९३६००</span></div>
+
+          <div class="name"><span>ग्रा.वि.अधिकारी </span></div>
+          <div class="num"><span>+९१ ९०११९६८३८५</span></div>
+
+          <div class="name"><span>उपसरपंच</span></div>
+          <div class="num"><span>+९१ ८३०८१९८७५६</span></div>
+
+          <a href="{% url 'imp_phono_tab' %}">See all Phone Numbers</a>
+        </div>
+      </div>
+      <div class="pp">
+        <div class="title">
+          <i class="fa-solid fa-bars"></i>
+          <h1>Privacy Policy</h1>
+        </div>
+        <div class="link">
+          <span><a href="">Privacy Policy</a></span>
+          <span><a href="">Terms and Conditions</a></span>
+          <span><a href="">Return Policy</a></span>
+        </div>
+      </div>
+      <div class="contact">
+        <div class="title">
+          <i class="fa-solid fa-envelope"></i>
+          <h1>ग्रा.पं.कार्यालय</h1>
+        </div>
+        <div class="info">
+          <p style="margin-bottom: 2rem">वडखळ ग्रामपंचायत ता.पेन जि.रायगड</p>
+          <span>फोन: +९१ ९८९०५९३६००</span>
+          <div class="link">
+            <span>Email: </span>
+            <a href="https://www.gmail.com">vadkahalgrampanchayat@gmail.com</a>
+          </div>
+          <div class="link">
+            <span>Website: </span>
+            <a href="">www.vadkhalgrampanchayat.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact End -->
+
+    <footer>
+      <div class="icons">
+        <img src="{% static 'home/images/twitter-logo.png' %}" alt="" />
+        <img src="{% static 'home/images/fb-logo.png' %}" alt="" />
+        <img src="{% static 'home/images/gplus-logo.png' %}" alt="" />
+        <img src="{% static 'home/images/insta-logo.png' %}" alt="" />
+      </div>
+      <p>&copy; Developed by ADMIN</p>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/c5f72b7e62.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

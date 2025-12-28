@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Vadkhal Grampanchayat</title>
+    <link rel="stylesheet" href="{% static 'home/css/hm.css' %}" />
+  </head>
+  <style>
+    .container .nav .menu li a:hover{
+      text-decoration: underline;
+    }
+  </style>
+  <body>
+    <!-- Header -->
+    <div class="container">
+      <ul class="nav">
+        <div class="logo">
+          <h1>Vadkhal Grampanchayat</h1>
+        </div>
+        <div class="menu">
+          <li><a href="/">Home</a></li>
+          <li><a href="{% url 'village_tab' %}">Village Info</a></li>
+          <li><a href="{% url 'imp_phono_tab' %}">IMP Phone NO.</a></li>
+          <li><a href="{% url 'members_tab' %}">Members</a></li>
+          <li><a href="{% url 'awards_tab' %}">Awards</a></li>
+          <li><a href="{% url 'gallery_tab' %}">Gallery</a></li>
+          <li><a href="{% url 'contact_tab' %}">Contact Us</a></li>
+        </div>
+      </ul>
+      <div class="heading">
+        <h1>Welcome to</h1>
+        <h2>Vadkhal Grampanchayat Portal</h2>
+      </div>
+    </div>
+    <!-- Header End -->
+
+    <!-- Content -->
+    <section class="content">
+      <div class="row1">
+        <div class="docs">
+          <div class="title">
+            <i class="fa-solid fa-newspaper"></i>
+            <h3>Documents</h3>
+          </div>
+          <div class="documents">
+            <div class="d">
+              <i class="fa-regular fa-file-pdf"></i>
+              <a href="">Document 1</a>
+            </div>
+            <hr />
+            <div class="d">
+              <i class="fa-regular fa-file-pdf"></i>
+              <a href="">Document 2</a>
+            </div>
+            <hr />
+            <div class="d">
+              <i class="fa-regular fa-file-pdf"></i>
+              <a href="">Document 3</a>
+            </div>
+            <hr />
+            <div class="d">
+              <i class="fa-regular fa-file-pdf"></i>
+              <a href="">Document 4</a>
+            </div>
+            <hr />
+          </div>
+          <a href="{% url 'documents_tab' %}">See all documnets</a>
+        </div>
+        <div class="award">
+          <div class="title">
+            <h1>Puraskar</h1>
+          </div>
+          <div class="img">
+            <img src="{% static 'home/images/ad.jpg' %}" alt="" />
+          </div>
+          
+        </div>
+      </div>
+      <div class="row2">
+        <div class="info">
+          <div class="head">
+            <h1>Vadkhal Grampanchayat</h1>
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+          <div class="gram-info">
+            <h1 style="text-align: center; margin-bottom: 1rem">
+              वडखळ गावाची यशोगाथा
+            </h1>
+            <hr />
+            <p style="margin-top: 2rem; line-height: 3rem;">
+                २०११ च्या जनगणनेनुसार कर्नाळा गावाचा स्थान कोड किंवा गाव कोड
+                ५५३४९८ आहे. कर्नाळा हे गाव महाराष्ट्र राज्यातील रायगड जिल्ह्यातील
+                पनवेल तालुक्यात आहे. हे उपजिल्हा मुख्यालय पनवेल (तहसीलदार
+                कार्यालय) पासून 18 किमी अंतरावर आणि जिल्हा मुख्यालय अलिबागपासून 56
+                किमी अंतरावर आहे. 2009 च्या आकडेवारीनुसार, कर्नाळा गाव देखील
+                ग्रामपंचायत आहे.
+  
+                गावाचे एकूण क्षेत्रफळ ६५९ हेक्टर अाहे. कर्नाळा गावाची एकूण
+                लोकसंख्या १,५०६ आहे, त्यापैकी पुरुषांची लोकसंख्या ७७४ आहे तर
+                महिलांची लोकसंख्या ७३२ आहे. कर्नाळा गावाचा साक्षरता दर ७६.४९% आहे,
+                त्यापैकी ८२.३०% पुरुष आणि ७०.३६% महिला साक्षर आहेत. कर्नाळा गावात
+                सुमारे ३२६ घरे आहेत.
+            </p>
+            <div class="button">
+              <a href="{% url 'village_tab' %}">See more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row3">
+        <div class="up-events">
+          <div class="head">
+            <i class="fa-solid fa-calendar-days"></i>
+            <h1>Upcomming Events</h1>
+          </div>
+          <p>There is no upcomming event</p>
+        </div>
+        <div class="village-map">
+          <div class="title">
+            <h1>Village Map</h1>
+          </div>
+          <div class="img">
+            <img src="{% static 'home/images/map.jpg' %}" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Content End -->
+    <!-- Map -->
+    <div class="map">
+     <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d483700.9921006442!2d73.05129!3d18.712668!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be874f28e2ffa9f%3A0x583d5c97370cf7aa!2sVadkhal%20Panchayat!5e0!3m2!1sen!2sin!4v1741250209755!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <!-- Map End -->
+
+    <!-- Contact -->
+    <section class="contact-info">
+      <div class="gp-info">
+        <div class="title">
+          <h1>ग्रामपंचायत वडखळ</h1>
+        </div>
+        <div class="info">
+          <p>
+            कर्नाळा ची एकुण लोकसंख्या ५८९४ आहे.गावात एकुण पुरुष १६४९
+            व स्रिया १६०४ आहेत.
+          </p> 
+          <p style="margin-top: 20px;">
+            गावाचे क्षेत्रफळ ६५९ चौरस कि.मी.आहे. गावाच्या
+            सभोवताली जवळपास ६५०० एकर शेत जमिन असुन त्यातील बहुतांशी जमिन बागायती
+            आहे.
+          </p>
+        </div>
+      </div>
+      <div class="phono">
+        <div class="title">
+          <i class="fa-solid fa-phone"></i>
+          <h1>दूरध्वनी क्रमांक </h1>
+        </div>
+        <div class="phone-num">
+          <div class="name"><span>सरपंच</span></div>
+          <div class="num"><span>+९१ ९८९०५९३६००</span></div>
+    
+          <div class="name"><span>ग्रा.वि.अधिकारी </span></div>
+          <div class="num"><span>+९१ ९०११९६८३८५</span></div>
+       
+          <div class="name"><span>उपसरपंच</span></div>
+          <div class="num"><span>+९१ ८३०८१९८७५६</span></div>
+        
+          <a href="{% url 'imp_phono_tab' %}">See all Phone Numbers</a>
+        </div>
+      </div>
+      <div class="pp">
+        <div class="title">
+          <i class="fa-solid fa-bars"></i>
+          <h1>Privacy Policy</h1>
+        </div>
+        <div class="link">
+          <span><a href="">Privacy Policy</a></span>
+          <span><a href="">Terms and Conditions</a></span>
+          <span><a href="">Return Policy</a></span>
+        </div>
+      </div>
+      <div class="contact">
+        <div class="title">
+          <i class="fa-solid fa-envelope"></i>
+          <h1>ग्रा.पं.कार्यालय</h1>
+        </div>
+        <div class="info">
+          <p style="margin-bottom: 2rem;">वडखळ ग्रामपंचायत
+            ता.पेन  जि.रायगड</p>
+              <span>फोन: +९१ ९८९०५९३६००</span>
+              <div class="link">
+                <span>Email: </span>
+                <a href="https://www.gmail.com">vadkhalgrampanchayat@gmail.com</a>
+              </div>
+              <div class="link">
+                <span>Website: </span>
+                <a href="">www.vadkhalgrampanchayat.com</a>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact End -->
+    
+    <footer>
+      <div class="icons">
+        <img src="{% static 'home/images/twitter-logo.png' %}" alt="">
+        <img src="{% static 'home/images/fb-logo.png' %}" alt="">
+        <img src="{% static 'home/images/gplus-logo.png' %}" alt="">
+        <img src="{% static 'home/images/insta-logo.png' %}" alt="">
+      </div>
+      <p> &copy; Developed by ADMIN</p>
+    </footer>
+    
+
+    <script
+      src="https://kit.fontawesome.com/c5f72b7e62.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
